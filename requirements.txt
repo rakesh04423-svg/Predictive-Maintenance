@@ -1,0 +1,16 @@
+ipykernel
+numpy
+pandas
+matplotlib
+scikit-learn
+seaborn
+scipy
+missingno
+plotly
+statsmodels
+xgboost
+lightgbm
+joblib
+streamlit
+openpyxl
+imbalanced-learn
